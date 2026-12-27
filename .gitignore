@@ -1,0 +1,25 @@
+# Fișiere compilate Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Build tools (Maven / Gradle)
+target/
+build/
+.gradle/
+
+# Setări IDE (IntelliJ IDEA, Eclipse, VS Code, NetBeans)
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+bin/
+.vscode/
+nbproject/private/
+
+# Fișiere sistem de operare
+.DS_Store
+Thumbs.db
